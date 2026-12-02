@@ -1,4 +1,4 @@
-{% macro render_header() %}
+{% component render_header(@config) %}
 {% set section = get_section(path="_index.md") %}
 <a href="{{ section.permalink | safe }}">
     <div class="logo">
@@ -14,4 +14,4 @@
     <a class="nav-item subtitle-text" href="{{ jobs_url }}">Positions</a>
     <a class="nav-item subtitle-text" href="https://github.com/sams-project-uk">Github</a>
 </nav>
-{% endmacro render_header %}
+{% endcomponent %}
