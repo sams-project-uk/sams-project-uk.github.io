@@ -1,5 +1,5 @@
 # The URL the site will be built for
-base_url = "https://sams-project-uk.github.io"
+base_url = "https://sams-project.ac.uk"
 
 title = "The SAMS Project"
 description = "The Solar Atmospheric Modelling Suite"
